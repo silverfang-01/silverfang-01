@@ -9,9 +9,6 @@
 <h3 align="center">🚀 Full-Stack Developer | 🤖 Aspiring AI Engineer | 🌱 Lifelong Learner</h3>
 
 <p align="center">
-  <a href="https://github.com/silverfang-01">
-    <img src="https://komarev.com/ghpvc/?silverfang-01=silverfang-01&label=Profile%20views&color=0e75b6&style=flat" alt="Profile views badge"/>
-  </a>
   <a href="https://twitter.com/<twitter>"><img src="https://img.shields.io/twitter/follow/<twitter>?logo=twitter&style=flat" /></a>
 </p>
 
