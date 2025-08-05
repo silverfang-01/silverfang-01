@@ -8,9 +8,6 @@
 <h1 align="center">Hi <img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="35">, I'm Swastik</h1>
 <h3 align="center">🚀 Full-Stack Developer | 🤖 Aspiring AI Engineer | 🌱 Lifelong Learner</h3>
 
-<p align="center">
-  <a href="https://twitter.com/<twitter>"><img src="https://img.shields.io/twitter/follow/<twitter>?logo=twitter&style=flat" /></a>
-</p>
 
 ---
 
